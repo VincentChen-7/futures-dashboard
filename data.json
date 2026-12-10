@@ -1,5 +1,5 @@
 {
- "lastUpdated": "20261209",
+ "lastUpdated": "20261210",
  "source": "东方财富期货龙虎榜（数据来源：大连商品交易所 / 上海期货交易所 每日持仓排名）",
  "records": [
   {
@@ -5198,6 +5198,29 @@
     "long": 11966,
     "short": 67602,
     "net": -55636
+   }
+  },
+  {
+   "date": "20261210",
+   "gs_iron": {
+    "long": 38342,
+    "short": 18897,
+    "net": 19445
+   },
+   "ms_iron": {
+    "long": 6500,
+    "short": 16077,
+    "net": -9577
+   },
+   "gs_rebar": {
+    "long": 26189,
+    "short": 63730,
+    "net": -37541
+   },
+   "gs_hrc": {
+    "long": null,
+    "short": 65108,
+    "net": null
    }
   }
  ]
