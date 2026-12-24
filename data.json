@@ -5433,13 +5433,13 @@
   {
    "date": "20261224",
    "gs_iron": {
-    "long": null,
-    "short": null,
-    "net": null
+    "long": 41007,
+    "short": 31262,
+    "net": 9745
    },
    "ms_iron": {
     "long": null,
-    "short": null,
+    "short": 18660,
     "net": null
    },
    "gs_rebar": {
